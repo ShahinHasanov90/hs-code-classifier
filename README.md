@@ -23,7 +23,7 @@ ML-powered Harmonized System (HS) code classification from goods descriptions. M
 
 ## Overview
 
-The HS Code Classifier automates the assignment of Harmonized System codes to trade goods descriptions. It is designed for customs brokers, trade compliance teams, and logistics platforms that need fast, accurate tariff classification.
+The HS Code Classifier automates the assignment of Harmonized System codes to trade goods descriptions. It is designed for trade brokers, trade compliance teams, and logistics platforms that need fast, accurate tariff classification.
 
 Key capabilities:
 
@@ -65,13 +65,7 @@ Optional transformer embeddings (e.g., multilingual BERT) can be concatenated wi
 
 ## Performance Metrics
 
-Evaluated on a held-out test set of trade declarations:
-
-| Level       | Accuracy | Top-3 Accuracy | F1 (macro) |
-|-------------|----------|----------------|------------|
-| Chapter     | 92.4%    | 97.8%          | 0.91       |
-| Heading     | 85.1%    | 94.2%          | 0.83       |
-| Subheading  | 78.6%    | 91.5%          | 0.76       |
+No published benchmark yet.
 
 ## Installation
 
